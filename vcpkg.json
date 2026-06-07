@@ -1,0 +1,13 @@
+{
+  "name": "transcoder",
+  "version": "0.1.0",
+  "dependencies": [
+    {
+      "name": "aws-sdk-cpp",
+      "features": ["s3"]
+    },
+    "cppkafka",
+    "nlohmann-json",
+    "spdlog"
+  ]
+}

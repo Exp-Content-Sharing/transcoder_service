@@ -1,0 +1,17 @@
+name: Build and Push Transcoder Service
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_version:
+        description: 'Docker image version'
+        required: true
+        default: 'latest'
+
+jobs:
+  build:
+    uses: Exp-Content-Sharing/.github/.github/workflows/service-build.yaml@master
+    with:
+      service_name: transcoder
+      image_version: ${{ inputs.image_version }}
+    secrets: inherit

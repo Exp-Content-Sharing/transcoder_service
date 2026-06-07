@@ -1,0 +1,17 @@
+name: Deploy Transcoder Service
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_version:
+        description: 'Helm chart/Image version'
+        required: true
+        default: 'latest'
+
+jobs:
+  deploy:
+    uses: Exp-Content-Sharing/.github/.github/workflows/service-deploy.yaml@master
+    with:
+      service_name: transcoder
+      image_version: ${{ inputs.image_version }}
+    secrets: inherit

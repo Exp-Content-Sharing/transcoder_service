@@ -1,0 +1,57 @@
+# Act local testing files
+.env
+.actrc
+.vars
+.secrets
+event.json
+
+.github/workflows/service-build.yaml
+.github/workflows/service-deploy.yaml
+
+build/*
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv
+env/
+venv/
+ENV/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Type checking
+.mypy_cache/
+.pyre/
+.typecheck_cache/
+
+# uv
+.uv/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+out/
+bin/
+
+# vcpkg
+vcpkg_installed/
+vcpkg-exports.json
+.vcpkg-root
+vcpkg.json.lock

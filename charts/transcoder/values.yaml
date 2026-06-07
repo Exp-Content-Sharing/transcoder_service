@@ -1,0 +1,36 @@
+replicaCount: 1
+
+image:
+  repository: transcoder
+  pullPolicy: Always
+  tag: "latest"
+
+serviceAccount:
+  create: true
+  annotations: {}
+  name: "transcoder-sa"
+
+configData:
+  environment: production
+  LOG_LEVEL: info
+  KAFKA_GROUP_ID: "transcoder-group"
+  OUTPUT_S3_PREFIX: "s3://YOUR-BUCKET-NAME/hls/"
+  TEMP_DIR: "/tmp/transcoder"
+  AWS_REGION: "us-east-1"
+  AWS_ENDPOINT_URL: ""
+
+secretData:
+
+resources: {}
+  # limits:
+  #   cpu: 100m
+  #   memory: 128Mi
+  # requests:
+  #   cpu: 100m
+  #   memory: 128Mi
+
+nodeSelector: {}
+
+tolerations: []
+
+affinity: {}
